@@ -132,7 +132,7 @@ app.post("/api/ai/complexity", async (req, res) => {
       "https://22803-mcuvbnt1-eastus2.cognitiveservices.azure.com/openai/deployments/gpt-4.1/chat/completions?api-version=2025-01-01-preview",
       {
         messages: [
-          { role: "system", content: "Analyze the time and space complexity of the following code snippet. Provide final answer for space and time complexity in Big O notation , clear any special characters from the output keep it clean." },
+          { role: "system", content: "Analyze the time and space complexity of the following code snippet. Provide final answer for space and time complexity in Big O notation , clear any special characters from the output keep it clean. No explanation only the final answer" },
           { role: "user", content: codeSnippet }
         ],
         max_tokens: 200,
